@@ -1,0 +1,14 @@
+C:\Users\USER\OneDrive - Universidad Estatal Amazónica\Documentos\Practico Experimental N3\experimental3\bin\Debug\net9.0\experimental3.exe
+C:\Users\USER\OneDrive - Universidad Estatal Amazónica\Documentos\Practico Experimental N3\experimental3\bin\Debug\net9.0\experimental3.deps.json
+C:\Users\USER\OneDrive - Universidad Estatal Amazónica\Documentos\Practico Experimental N3\experimental3\bin\Debug\net9.0\experimental3.runtimeconfig.json
+C:\Users\USER\OneDrive - Universidad Estatal Amazónica\Documentos\Practico Experimental N3\experimental3\bin\Debug\net9.0\experimental3.dll
+C:\Users\USER\OneDrive - Universidad Estatal Amazónica\Documentos\Practico Experimental N3\experimental3\bin\Debug\net9.0\experimental3.pdb
+C:\Users\USER\OneDrive - Universidad Estatal Amazónica\Documentos\Practico Experimental N3\experimental3\obj\Debug\net9.0\experimental3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER\OneDrive - Universidad Estatal Amazónica\Documentos\Practico Experimental N3\experimental3\obj\Debug\net9.0\experimental3.AssemblyInfoInputs.cache
+C:\Users\USER\OneDrive - Universidad Estatal Amazónica\Documentos\Practico Experimental N3\experimental3\obj\Debug\net9.0\experimental3.AssemblyInfo.cs
+C:\Users\USER\OneDrive - Universidad Estatal Amazónica\Documentos\Practico Experimental N3\experimental3\obj\Debug\net9.0\experimental3.csproj.CoreCompileInputs.cache
+C:\Users\USER\OneDrive - Universidad Estatal Amazónica\Documentos\Practico Experimental N3\experimental3\obj\Debug\net9.0\experimental3.dll
+C:\Users\USER\OneDrive - Universidad Estatal Amazónica\Documentos\Practico Experimental N3\experimental3\obj\Debug\net9.0\refint\experimental3.dll
+C:\Users\USER\OneDrive - Universidad Estatal Amazónica\Documentos\Practico Experimental N3\experimental3\obj\Debug\net9.0\experimental3.pdb
+C:\Users\USER\OneDrive - Universidad Estatal Amazónica\Documentos\Practico Experimental N3\experimental3\obj\Debug\net9.0\experimental3.genruntimeconfig.cache
+C:\Users\USER\OneDrive - Universidad Estatal Amazónica\Documentos\Practico Experimental N3\experimental3\obj\Debug\net9.0\ref\experimental3.dll
